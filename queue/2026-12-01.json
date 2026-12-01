@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-01",
+  "threads": [
+    {
+      "slot": "morning",
+      "type": "news",
+      "publish_at": "2026-12-01T08:10:00+09:00",
+      "pillar": "소상공인 지원 예산 감액 기사를 사장님 속마음으로 번역, 지원사업 미리 챙기기",
+      "text": "지원 강화한다더니 관련 예산이 줄었다는 기사 봤어?\n\n읽다가 든 생각.\n\"그래서 내 가게엔 뭐가 달라지는데.\"\n\n알아볼 시간도 없고, 어차피 나랑은 먼 얘기 같고.\n근데 이런 때일수록 내가 받을 수 있는 게 뭔지 미리 훑어둔 사장님이 덜 흔들리더라.\n\n사장님은 지원사업 마지막으로 찾아본 게 언제야?",
+      "approved": false,
+      "status": "pending"
+    },
+    {
+      "slot": "noon",
+      "type": "recruit",
+      "publish_at": "2026-12-01T12:20:00+09:00",
+      "pillar": "내가 일하는 방식 소개형: 세팅 4주 흐름과 현장 경험, 무료 진단 CTA",
+      "text": "플레이스 맡기면 뭐가 달라지냐고 물으면, 나는 4주 얘기부터 해.\n\n내 세팅은 4주야.\n가게 얘기를 먼저 듣고 → 플레이스를 살펴보고 → 손볼 것을 추려서 → 고치고 → 어떻게 바뀌었는지 같이 봐.\n\n식당, 펍, 카페, 숙소, 미용실까지 현장에서 직접 맡아본 방식이야.\n\n내 가게 플레이스가 궁금하면\n프로필 링크(홈페이지)에서 무료 플레이스 진단 신청해줘.",
+      "approved": false,
+      "status": "pending"
+    },
+    {
+      "slot": "evening",
+      "type": "empathy",
+      "publish_at": "2026-12-01T20:40:00+09:00",
+      "pillar": "임대료(월세) 나가는 날의 마음, 질문형 마무리",
+      "text": "월세 날은 왜 한 달이 이렇게 빨리 오는지.\n\n엊그제 낸 것 같은데 또 이체 버튼 앞이야.\n손님이 많았든 적었든\n월세는 그날 그대로 따박따박.\n\n누구한테 말하기도 애매해서\n조용히 앱 닫고 가게 불 켜는 거지.\n\n사장님들은 이런 날 어떻게 넘겨?",
+      "approved": false,
+      "status": "pending"
+    }
+  ],
+  "carousel": {
+    "topic": "2026년 4차 소상공인 온라인 홍보 지원사업, 신청 전 사장님이 준비할 것",
+    "episode": 19,
+    "kicker": "동네 가게 마케팅 수업 19교시 · 이슈 특강",
+    "news_based": "중기부, 2026년 4차 소상공인 온라인 홍보 지원사업 참여기업 모집",
+    "cover": {
+      "title": "지원사업 열리면\n바로 신청할까",
+      "photo_query": "cafe owner looking at smartphone"
+    },
+    "sections": [
+      {
+        "heading": "조건은 공식 공고에서 확인한다",
+        "body": "중기부가 2026년 4차 소상공인 온라인 홍보 지원사업 참여기업을 모집한다. 조건은 요약글 말고 공식 공고에서 확인한다.\n\n**메모장에 대상·지원 내용·기간·제출서류 네 칸을 만들어 공고 문장 그대로 옮겨 적자.** 쓰다 보면 우리 가게가 해당될지 윤곽이 잡힌다.",
+        "photo_query": "laptop on cafe table reading"
+      },
+      {
+        "heading": "가게 자료 폴더부터 만든다",
+        "body": "신청서를 쓰려고 앉으면 대체로 사진과 영업 정보를 찾느라 시간이 간다. 필요한 서류는 공고마다 다르니 그건 공고를 보고 맞추면 된다.\n\n**휴대폰에 '가게 자료' 폴더를 만들어 대표 메뉴 사진, 매장 외관, 메뉴판, 영업시간 메모를 넣어두자.** 어느 신청에서든 꺼내 쓸 수 있다.",
+        "photo_query": "chef plating dish closeup"
+      },
+      {
+        "heading": "홍보 고민은 한 줄로 적는다",
+        "body": "지원사업은 받는 것보다 무엇에 쓰느냐가 더 중요하다. 사진이 약한지, 가게 소개가 막연한지, 신규 손님이 안 오는지 먼저 갈라봐야 한다.\n\n**우리 가게 온라인에서 가장 막히는 곳을 '○○이 부족하다' 한 줄로 적어두자.** 신청 항목을 읽을 때 기준이 되고, 참여하게 되더라도 방향이 흔들리지 않는다.",
+        "photo_query": "handwritten sticky notes on desk"
+      },
+      {
+        "heading": "오늘은 검색 화면 3장 캡처",
+        "body": "네이버와 인스타에서 우리 가게 이름을 직접 검색해 보자. 손님이 처음 보는 화면이 곧 지금의 온라인 홍보 상태다.\n\n**플레이스 첫 화면, 인스타 프로필, 검색 결과 이 세 장을 캡처해 '가게 자료' 폴더에 넣어두자.** 공고 준비의 출발점이자 나중에 비교할 기준이 된다.",
+        "photo_query": "hand holding smartphone in cafe"
+      }
+    ],
+    "caption": "지원 공고는 읽기 전에\n우리 가게 화면부터 봐요\n\n동네 가게 마케팅 수업 19교시 · 이슈 특강 정리\n✔️ 조건은 공식 공고에서 확인한다\n✔️ 가게 자료 폴더부터 만든다\n✔️ 홍보 고민은 한 줄로 적는다\n\n📝 오늘의 숙제\n오늘은 검색 화면 3장 캡처\n\n📰 참고: 위런치 보도 · 세부 조건은 공식 공고를 꼭 확인하세요\n\n📤 주변 사장님한테도 공유해 주세요\n이런 소식은 아는 사람만 챙겨요\n\n🔔 다음 소식도 놓치지 않게 @cml.place 팔로우\n\n#자영업자 #소상공인 #사장님 #소상공인지원사업 #온라인홍보 #중소벤처기업부 #가게마케팅 #네이버플레이스",
+    "photos": [
+      {
+        "slide": "cover",
+        "id": "pb:4184801",
+        "provider": "Pixabay",
+        "photographer": "franpazos",
+        "url": "https://pixabay.com/photos/social-networks-cellular-smartphone-4184801/",
+        "query": "cafe owner looking at smartphone"
+      },
+      {
+        "slide": "s1",
+        "id": "pb:4660847",
+        "provider": "Pixabay",
+        "photographer": "uh_yeah_20101995",
+        "url": "https://pixabay.com/photos/space-interior-design-architecture-4660847/",
+        "query": "laptop on cafe table reading"
+      },
+      {
+        "slide": "s2",
+        "id": "pb:2853387",
+        "provider": "Pixabay",
+        "photographer": "drawsandcooks",
+        "url": "https://pixabay.com/photos/gastronomy-food-entry-2853387/",
+        "query": "chef plating dish closeup"
+      },
+      {
+        "slide": "s3",
+        "id": "pb:3233653",
+        "provider": "Pixabay",
+        "photographer": "geralt",
+        "url": "https://pixabay.com/photos/laptop-reminders-busy-stickies-3233653/",
+        "query": "handwritten sticky notes on desk"
+      },
+      {
+        "slide": "s4",
+        "id": "pb:698624",
+        "provider": "Pixabay",
+        "photographer": "StockSnap",
+        "url": "https://pixabay.com/photos/mobile-smartphone-technology-coffee-698624/",
+        "query": "hand holding smartphone in cafe"
+      }
+    ],
+    "missing_photos": 0,
+    "overflow_slides": [],
+    "images": [
+      "out/2026-12-01/01.jpg",
+      "out/2026-12-01/02.jpg",
+      "out/2026-12-01/03.jpg",
+      "out/2026-12-01/04.jpg",
+      "out/2026-12-01/05.jpg",
+      "out/2026-12-01/06.jpg"
+    ],
+    "publish_at": "2026-12-01T19:10:00+09:00",
+    "approved": false,
+    "status": "pending"
+  }
+}
