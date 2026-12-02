@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-03",
+  "threads": [
+    {
+      "slot": "morning",
+      "type": "news",
+      "publish_at": "2026-12-03T08:10:00+09:00",
+      "pillar": "예산안 통과 소식에 '그래서 내 가게는?' 싶은 속마음",
+      "text": "예산 늘었다는 기사, 읽고 나서 \"그래서 나는?\" 했지.\n\n소상공인 지원이 담겼다고는 하는데\n내 가게가 받을 수 있는 건 뭔지,\n어디서 확인하는지부터 막막하더라.\n\n바쁜 와중에 공고문 읽을 시간은 없고\n괜히 나만 놓치는 것 같고.\n\n사장님은 이런 소식, 어디서 제일 먼저 챙겨 봐?",
+      "approved": false,
+      "status": "pending"
+    },
+    {
+      "slot": "noon",
+      "type": "recruit",
+      "publish_at": "2026-12-03T12:20:00+09:00",
+      "pillar": "문제 지적형: 대표 사진 첫 장부터 손님 눈에 안 맞는 플레이스",
+      "text": "플레이스 대표 사진 첫 장이 흐린 메뉴판이면, 손님은 거기서 넘기기 쉬워.\n\n열심히 하는데 손님 눈엔 잘 안 보이는 가게, 생각보다 많더라.\n\n내가 하는 건 이거야.\n네이버 플레이스를 손님 입장에서 쭉 보고\n고칠 곳을 하나씩 짚어서 전달해.\n사진, 소식, 키워드, 리뷰 답글까지.\n\n첫 상담이랑 진단은 무료야.\n프로필 링크(홈페이지)에서 무료 플레이스 진단 신청해줘.",
+      "approved": false,
+      "status": "pending"
+    },
+    {
+      "slot": "evening",
+      "type": "empathy",
+      "publish_at": "2026-12-03T20:40:00+09:00",
+      "pillar": "마케팅에 돈 쓰고 뭘 했는지 몰랐던 경험",
+      "text": "마케팅 맡기고 \"이번 달에 뭐 했지?\" 싶었던 적 있어?\n\n보고서는 받았는데 숫자가 무슨 뜻인지 모르겠고\n물어보자니 내가 바보 같고\n안 물어보자니 돈이 아깝고.\n\n결과가 안 보이는 것보다 더 힘든 건\n뭘 했는지 모르는 거더라.\n\n사장님은 맡겼을 때 뭘 제일 알고 싶었어?",
+      "approved": false,
+      "status": "pending"
+    }
+  ],
+  "carousel": {
+    "topic": "사진 한 장으로 분위기 전달하는 촬영 팁",
+    "episode": 20,
+    "kicker": "동네 가게 마케팅 수업 20교시",
+    "news_based": "",
+    "cover": {
+      "title": "폰으로 찍어도\n분위기가 날까",
+      "photo_query": "woman taking photo of coffee with phone"
+    },
+    "sections": [
+      {
+        "heading": "촬영 전에 창가 빛부터 확인한다",
+        "body": "카페나 식당 사진이 어두워 보이는 이유는 대체로 카메라가 아니라 빛이다. 형광등 아래에서 찍으면 음식 색이 탁해지기 쉽다.\n\n**손님이 가장 좋아하는 창가 자리에서 한 장 찍어보는 게 시작이다.** 낮 시간대에 창 옆 테이블로 접시를 옮기기만 해도 인상이 꽤 달라진다.",
+        "photo_query": "sunlight window cafe table"
+      },
+      {
+        "heading": "한 장에는 피사체를 하나만 담는다",
+        "body": "메뉴가 예뻐 보이길 바라며 소품을 이것저것 얹다 보면 오히려 시선이 흩어진다. 접시 하나, 잔 하나가 주인공이면 충분하다.\n\n**찍기 전에 화면 가장자리의 물티슈와 리모컨부터 치운다.** 대체로 사진 속 어수선함은 찍은 뒤가 아니라 찍기 전에 정리하는 편이 빠르다.",
+        "photo_query": "single plate on wooden table"
+      },
+      {
+        "heading": "카메라 높이는 메뉴에 맞춰 바꾼다",
+        "body": "음료는 눈높이에서 찍어야 층과 컵 모양이 살고, 접시 위 음식은 위에서 내려다봐야 구성이 한눈에 들어온다. 같은 높이로 다 찍으면 장점이 묻힌다.\n\n**음료는 눈높이, 접시는 위에서 내려다보는 각도로 한 컷씩 찍는다.** 경험상 이 두 가지만 구분해도 사진이 한결 정돈돼 보인다.",
+        "photo_query": "iced coffee glass closeup"
+      },
+      {
+        "heading": "사람의 흔적을 한 조각 넣는다",
+        "body": "빈 테이블 사진은 깔끔하지만 온기가 덜하다. 컵을 쥔 손, 빵을 집는 손처럼 손만 들어가도 이 자리의 분위기가 보인다.\n\n**직원이나 지인의 손을 빌려 사진 한 장에 동작을 넣는다.** 손님 얼굴이 나오면 반드시 동의를 구하고, 어렵다면 손만 찍는다.",
+        "photo_query": "hands holding coffee cup"
+      },
+      {
+        "heading": "오늘은 대표 메뉴 한 컷만 찍는다",
+        "body": "오늘 오후 창가 자리를 비워 두고 대표 메뉴 하나를 옮겨 놓는다. 눈높이, 위에서 본 각도, 손이 들어간 컷까지 세 장이면 충분하다.\n\n**세 장 중 가장 먼저 눈이 가는 한 장을 골라 오늘 안에 올린다.** 나머지는 다음 주 게시물로 남겨 둔다.",
+        "photo_query": "hand choosing photo on smartphone"
+      }
+    ],
+    "caption": "분위기는 장비보다 빛에서\n먼저 결정되곤 해요\n\n동네 가게 마케팅 수업 20교시 정리\n✔️ 촬영 전에 창가 빛부터 확인한다\n✔️ 한 장에는 피사체를 하나만 담는다\n✔️ 카메라 높이는 메뉴에 맞춰 바꾼다\n✔️ 사람의 흔적을 한 조각 넣는다\n\n📝 오늘의 숙제\n오늘은 대표 메뉴 한 컷만 찍는다\n\n저장해두고 필요할 때 꺼내 보세요\n\n#자영업자 #소상공인 #사장님 #사진촬영팁 #음식사진 #카페운영 #가게마케팅 #인스타마케팅",
+    "photos": [
+      {
+        "slide": "cover",
+        "id": "pb:6565837",
+        "provider": "Pixabay",
+        "photographer": "MAILAI",
+        "url": "https://pixabay.com/photos/girl-phone-camera-photo-street-6565837/",
+        "query": "woman taking photo of coffee with phone"
+      },
+      {
+        "slide": "s1",
+        "id": "pb:174916",
+        "provider": "Pixabay",
+        "photographer": "12019",
+        "url": "https://pixabay.com/photos/arboretum-salt-lake-city-utah-trees-174916/",
+        "query": "sunlight window cafe table"
+      },
+      {
+        "slide": "s2",
+        "id": "pb:8235059",
+        "provider": "Pixabay",
+        "photographer": "TheDesignLady87",
+        "url": "https://pixabay.com/photos/mug-coffee-cup-black-breakfast-8235059/",
+        "query": "single plate on wooden table"
+      },
+      {
+        "slide": "s3",
+        "id": "pb:2710818",
+        "provider": "Pixabay",
+        "photographer": "Bru-nO",
+        "url": "https://pixabay.com/photos/iced-coffee-coffee-drink-enjoyment-2710818/",
+        "query": "iced coffee glass closeup"
+      },
+      {
+        "slide": "s4",
+        "id": "pb:3027830",
+        "provider": "Pixabay",
+        "photographer": "Engin_Akyurt",
+        "url": "https://pixabay.com/photos/coffee-latte-morning-good-morning-3027830/",
+        "query": "hands holding coffee cup"
+      },
+      {
+        "slide": "s5",
+        "id": "pb:3353701",
+        "provider": "Pixabay",
+        "photographer": "Erik_Lucatero",
+        "url": "https://pixabay.com/photos/technology-smartphone-telephone-3353701/",
+        "query": "hand choosing photo on smartphone"
+      }
+    ],
+    "missing_photos": 0,
+    "overflow_slides": [],
+    "images": [
+      "out/2026-12-03/01.jpg",
+      "out/2026-12-03/02.jpg",
+      "out/2026-12-03/03.jpg",
+      "out/2026-12-03/04.jpg",
+      "out/2026-12-03/05.jpg",
+      "out/2026-12-03/06.jpg",
+      "out/2026-12-03/07.jpg"
+    ],
+    "publish_at": "2026-12-03T19:10:00+09:00",
+    "approved": false,
+    "status": "pending"
+  }
+}
