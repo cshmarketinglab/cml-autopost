@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-05",
+  "threads": [
+    {
+      "slot": "morning",
+      "type": "news",
+      "publish_at": "2026-12-05T08:10:00+09:00",
+      "pillar": "배달비 인상 뉴스를 볼 때 손님한테 말 못 하고 속으로 계산하는 마음",
+      "text": "배달비 손본다는 소식 뜰 때마다 계산기부터 두드리게 돼.\n\n쿠팡이츠가 한집배달비 행사를 끝낸다는 기사가 나왔더라.\n\n손님한테는 말도 못 하고\n속으로만 \"주문 줄면 어쩌지\" 하게 되잖아.\n\n사장님은 이런 소식 보면 제일 먼저 뭐부터 계산해?",
+      "approved": false,
+      "status": "pending"
+    },
+    {
+      "slot": "noon",
+      "type": "recruit",
+      "publish_at": "2026-12-05T12:20:00+09:00",
+      "pillar": "업종마다 플레이스 세팅이 달라야 한다는 현장 경험 소개형",
+      "text": "카페 플레이스랑 술집 플레이스, 똑같이 세팅하면 안 돼.\n\n손님이 눈여겨보는 포인트가 다르거든.\n\n나는 식당, 펍, 카페, 숙소, 미용실까지 현장에서 직접 마케팅을 맡아왔어.\n\n그래서 진단도 업종 기준으로 봐.\n네이버 플레이스를 보고 개선점을 상세하게 전달해줄게.\n\n프로필 링크(홈페이지)에서 무료 플레이스 진단 신청해.",
+      "approved": false,
+      "status": "pending"
+    },
+    {
+      "slot": "evening",
+      "type": "empathy",
+      "publish_at": "2026-12-05T20:40:00+09:00",
+      "pillar": "오픈 전 새벽 준비 시간의 외로움과 보이지 않는 노력",
+      "text": "오픈 한 시간 전, 불도 안 켠 가게에 나 혼자 서 있어.\n\n육수 올리고, 재료 꺼내고, 바닥 닦고.\n아무도 안 보는 시간이 사실 제일 길어.\n\n손님이 \"맛있네\" 하고 가는 한 그릇은\n이 시간이 쌓여서 나오는 거잖아.\n\n오늘도 먼저 나온 사장님, 그 시간을 알아주는 사람이 한 명쯤은 있었으면 좋겠다.",
+      "approved": false,
+      "status": "pending"
+    }
+  ],
+  "carousel": null,
+  "carousel_error": "Claude 응답 JSON 파싱 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChhoUhbM8JGyckVT9PDn7, path: /v1/messages, type: invalid_request_error)"
+}
